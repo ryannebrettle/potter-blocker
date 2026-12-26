@@ -45,7 +45,7 @@ It asks to read the pages you visit because that is how it finds things to hide.
 
 ## Something got through?
 
-Open an issue with the site and a screenshot. To add words yourself, edit `extension/terms.js`.
+Open an issue with the site and a screenshot. To add words yourself, edit `terms.js`.
 
 ## Licence
 
