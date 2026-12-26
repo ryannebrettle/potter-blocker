@@ -1,12 +1,10 @@
 # Potter Blocker
 
+### Some people might be sick of the Wizard who shall not be named, some people might be hurt by their mention. Well, no more.
+
 A browser extension that removes Harry Potter from your web: ads, posts, videos, search results, streaming rows and stray mentions.
 
 Made by **Ryanne Brettle**.
-
-## Why
-
-Some people might be sick of the Wizard who shall not be named, some people might be hurt by their mention. Well, no more.
 
 ## What it does
 
