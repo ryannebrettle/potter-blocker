@@ -1,0 +1,33 @@
+name: Something got through
+description: The blocker missed something, or hid something it shouldn't have
+title: "[Site name] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened?
+      options:
+        - It missed something
+        - It hid something it shouldn't have
+        - It broke a page
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Which page?
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What did you see?
+      description: A screenshot helps a lot. Check it doesn't show anything private.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Browser and extension version
+      placeholder: Chrome, 1.2.0

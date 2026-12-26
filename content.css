@@ -1,0 +1,3 @@
+[data-pb-hidden] { display: none !important; }
+html[data-pb-frame] { visibility: hidden !important; }
+::highlight(potter-blocker) { color: transparent; background-color: #6b6375; }

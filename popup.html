@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Potter Blocker</title>
+<style>
+body{width:280px;margin:0;padding:16px;background:#17131c;color:#f1ecf5;font:14px/1.5 system-ui,sans-serif}
+h1{font-size:18px;margin:0}p{margin:2px 0 12px;color:#bdb2c8}
+label{display:flex;justify-content:space-between;gap:12px;padding:7px 0}
+label[hidden]{display:none}
+label.col{display:block}input{accent-color:#c79bea}
+textarea{box-sizing:border-box;width:100%;height:72px;margin-top:4px;background:#241e2b;color:inherit;
+border:1px solid #584c64;border-radius:6px;padding:6px;font:inherit}
+</style>
+<h1>Potter Blocker</h1><p id="status">Not running on this page</p>
+<label>Blocking on<input type="checkbox" id="on"></label>
+<label>Cover whole pages about it<input type="checkbox" id="shield"></label>
+<label>Also block the author<input type="checkbox" id="author"></label>
+<label id="siteRow" hidden>Allow on this site<input type="checkbox" id="site"></label>
+<label class="col">Your own words, one per line<textarea id="extra"></textarea></label>
+<script src="terms.js"></script><script src="popup.js"></script></html>

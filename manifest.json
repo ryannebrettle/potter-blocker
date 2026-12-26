@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Potter Blocker",
+  "version": "1.2.0",
+  "description": "Removes the wizard franchise from your web. Runs locally, sends nothing anywhere.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "Potter Blocker" },
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*"],
+    "js": ["terms.js", "content.js"],
+    "css": ["content.css"],
+    "run_at": "document_start",
+    "all_frames": true,
+    "match_about_blank": true
+  }]
+}
