@@ -6,7 +6,7 @@ Made by **Ryanne Brettle**.
 
 ## Why
 
-You should get to decide what follows you around the internet.
+Some people might be sick of the Wizard who shall not be named, some people might be hurt by their mention. Well, no more.
 
 ## What it does
 
